@@ -1,3 +1,4 @@
+// Artwork (c) 2026 tukikouyou, all rights reserved. Not covered by the MIT License: see LICENSE.
 // Pixel art of the pet, drawn by hand on a 40 by 48 grid: [x, y, width, height, color].
 export type Rect = readonly [number, number, number, number, string]
 

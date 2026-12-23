@@ -43,6 +43,13 @@ claude plugin install kaede-live-full --marketplace tukikouyou/kaede-live-mod
 claude plugin disable kaede-live@tukikouyou-kaede
 ```
 
+## 许可
+
+- **代码**：[MIT](LICENSE)，可以自由使用和修改。
+- **角色和画面**：不在 MIT 范围内，保留所有权利。包括千尋かえで的名字、形象和设计，以及 `scene.ts` 里的画面和 `sprites.ts` 里的桌宠像素画。
+
+你可以安装这个主题自己使用。未经 tukikouyou 书面许可，请不要提取、修改、转载、出售这些画面，或将其用于训练模型。想做自己的主题，可以保留代码，换上你自己的画。
+
 ## 关于角色
 
 千尋かえで是 tukikouyou 的 AI VTuber 角色。主题里的画面和桌宠都以她为原型。
