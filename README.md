@@ -2,7 +2,7 @@
 
 AI VTuber「千尋かえで」的 Claude Code 主题：月夜、星空、直播桌，还有一只可以拖动的 Q 版桌宠。
 
-- 油画风的かえで坐在月亮前，桌上有兔子马克杯、粉色键盘和兔子鼠标
+- 油画风的かえで坐在月亮前，桌上有兔子马克杯、粉色键盘和兔耳鼠标
 - 小圆点星星不规则地出现、消失
 - 桌宠会呼吸、眨眼、动耳朵；按住可以拖动，点一下会说话；Claude 干活时她也会跟着想
 
@@ -22,20 +22,20 @@ AI VTuber「千尋かえで」的 Claude Code 主题：月夜、星空、直播�
 在终端里运行其中一条，装好后重新打开桌面应用：
 
 ```
-claude plugin install kaede-live --marketplace tukikouyou/kaede-live
+claude plugin install kaede-live --marketplace tukikouyou/kaede-live-mod
 ```
 
 ```
-claude plugin install kaede-live-full --marketplace tukikouyou/kaede-live
+claude plugin install kaede-live-full --marketplace tukikouyou/kaede-live-mod
 ```
 
 也可以在终端的 Claude Code 会话里输入下面这条，按 `y` 添加来源，再选择安装范围：
 
 ```
-/plugin install kaede-live --marketplace tukikouyou/kaede-live
+/plugin install kaede-live --marketplace tukikouyou/kaede-live-mod
 ```
 
-或者在桌面应用里点输入框旁的 +，选 Plugins，用 `tukikouyou/kaede-live` 添加 marketplace，再添加插件。
+或者在桌面应用里点输入框旁的 +，选 Plugins，用 `tukikouyou/kaede-live-mod` 添加 marketplace，再添加插件。
 
 ## 停用
 

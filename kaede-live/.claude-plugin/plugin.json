@@ -1,6 +1,6 @@
 {
   "name": "kaede-live",
-  "version": "0.6.0",
+  "version": "0.7.0",
   "description": "千尋かえで的月夜直播间主题，附可拖动的 Q 版桌宠",
   "author": { "name": "tukikouyou" },
   "types": "./types/index.d.ts"

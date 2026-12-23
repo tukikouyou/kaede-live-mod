@@ -1,6 +1,6 @@
 {
   "name": "kaede-live-full",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "description": "千尋かえで的月夜直播间主题（完全版）：GPU 星空、花瓣与落叶，附可拖动的 Q 版桌宠",
   "author": { "name": "tukikouyou" },
   "types": "./types/index.d.ts"
