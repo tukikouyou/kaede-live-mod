@@ -5,12 +5,12 @@
     {
       "name": "kaede-live",
       "source": "./kaede-live",
-      "description": "千尋かえで的月夜直播间主题，附可拖动的 Q 版桌宠（轻量版）"
+      "description": "千尋かえで的月夜直播间主题（性能版）：静止画面，平时不重画，附可拖动的 Q 版桌宠"
     },
     {
       "name": "kaede-live-full",
       "source": "./kaede-live-full",
-      "description": "千尋かえで的月夜直播间主题（完全版）：GPU 星空、花瓣与落叶"
+      "description": "千尋かえで的月夜直播间主题（全特效版）：流星、星空、花瓣、光晕，附会呼吸的 Q 版桌宠"
     }
   ]
 }

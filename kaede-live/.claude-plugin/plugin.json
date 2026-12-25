@@ -1,7 +1,7 @@
 {
   "name": "kaede-live",
-  "version": "0.7.0",
-  "description": "千尋かえで的月夜直播间主题，附可拖动的 Q 版桌宠",
+  "version": "1.0.0",
+  "description": "千尋かえで的月夜直播间主题（性能版）：静止画面，平时不重画，附可拖动的 Q 版桌宠",
   "author": { "name": "tukikouyou" },
   "types": "./types/index.d.ts"
 }

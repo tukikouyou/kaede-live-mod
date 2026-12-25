@@ -123,30 +123,40 @@ export const register: Register = on => {
     const isBeside = maxColumns >= PET.columns
     const columns = Math.floor(floatColumns)
     const rows = Math.floor(floatRows) + (isBeside ? PROMPT_ROWS : 0)
-    // The region is the pet's whole range: its blank parts let the pointer through.
-    const range = (
-      <Box width={columns} height={rows}>
-      <Box position="absolute" left={0} top={0}>
+    const kept = (await read($, spot)) ?? { right: 0, bottom: 0 }
+    const place = {
+      right: Math.min(kept.right, columns - PET.columns),
+      bottom: Math.min(kept.bottom, rows - PET.rows),
+    }
+    // The whole range while nothing runs. While text pours in, the gutter the pet stands in
+    // alone: a region over the text is drawn again for each line that arrives.
+    const gutter = Math.floor(maxColumns) - 1
+    const petLeft = columns - PET.columns - place.right
+    const isLeft = petLeft + PET.columns <= gutter
+    const isInGutter = isLeft || petLeft >= columns - gutter
+    const isNarrow = isWorking && isBeside && isInGutter
+    const origin = isNarrow && !isLeft ? columns - gutter : 0
+    const width = isNarrow ? gutter : columns
+    const pet = (
       <Client
         key="pet"
         module="./pet.tsx"
-        props={{ isWorking, columns, rows, spot: await read($, spot) }}
-        width={columns}
+        props={{ isLively: true, isWorking, spot: place, range: { columns, rows }, origin, columns: width }}
+        width={width}
         height={rows}
       />
-      </Box>
-      </Box>
     )
+    const left = Math.floor(maxColumns) - columns + origin
 
     return (
       <Box width={0} height={1}>
         {isBeside ? (
-          <Box position="absolute" left={maxColumns - columns} bottom={0}>
-            {range}
+          <Box position="absolute" left={left} bottom={0}>
+            {pet}
           </Box>
         ) : (
-          <Box position="absolute" anchor="above" left={maxColumns - columns}>
-            {range}
+          <Box position="absolute" anchor="above" left={left}>
+            {pet}
           </Box>
         )}
       </Box>
